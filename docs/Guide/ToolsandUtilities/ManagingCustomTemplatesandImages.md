@@ -20,15 +20,13 @@ To create a custom image or My Image, follow these steps:
 1. Navigate to **Compute** > **Linux Instances**. The following screen appears:![New Linux Instance](img/NewLinuxInstance.png)
 2. Click on your created Linux instance name from the list.
 3. Click **Volumes**. The following screen appears:
-4. Click the **Create Restore Point** icon (highlighted in red). The following screen appears:
-	 ![Restore Point](img/RestorePoint1.png)
+4. Click the **Create Restore Point** icon (highlighted in red). The following screen appears:![Restore Point](img/RestorePoint1.png)
 5. Click the **Create Restore Point**. The disk restore point is created.
 6. Navigate to **Tools and Utilities > Restore Points**. The following screen appears![Disk Restore Point](img/DiskRestorePoint.png)
 7. Click the **Create Image** icon (highlighted in red). The following screen appears where you provide the required details:![Image Creation](img/ImageCreation.png)
 8. Click the **Yes** button.
 9. Navigate to **Tools and Utilities > My Images**. The following screen appears:![My Images](img/Myimages1.png)
 ## Deleting a Custom Image
-
 Deleting custom images or My Image allows you to remove custom images that are no longer required. This helps keep the image repository organised and ensures that only relevant images are available for future use.
 
 To delete a custom image or My Image, follow these steps:

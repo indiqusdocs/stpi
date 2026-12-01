@@ -3,13 +3,10 @@ sidebar_position: 3
 ---
 # Managing Instance and Disk Restore Points 
 Restore points use the Ananta Block Volume service and occupy billable storage space.
-
 You can view and manage all your instance and disk restores points, and perform various associated operations.
 
 ## Instance Restore Point
-
 The Instance Restore Point lists the following details:
-
 - Restore Point
 - Internal Name
 - Type
