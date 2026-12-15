@@ -13,15 +13,72 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Guide/Compute/RHELInstances/CreatingRHELInstances.md",
+                "file": "docs/Guide/AccountCentre/SupportandTickets.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CreatingRHELInstances"
+              "title": "SupportandTickets"
+            }
+          },
+          {
+            "id": "382c5f3d690b69e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/Guide/Compute/Autoscale/ModifyingConfigurations.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ModifyingConfigurations"
+            }
+          },
+          {
+            "id": "7484f3a39fd2190d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/Guide/ToolsandUtilities/ManagingSSHKeysandKeyPairs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ManagingSSHKeysandKeyPairs"
+            }
+          },
+          {
+            "id": "3737e9ea949156c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/Guide/ToolsandUtilities/ManagingSSHKeysandKeyPairs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ManagingSSHKeysandKeyPairs"
+            }
+          },
+          {
+            "id": "b78177afb20d3d2f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "img 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "img 1"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -41,7 +98,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -78,7 +137,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 343.5
+    "width": 424.16668701171875
   },
   "right": {
     "id": "f27b6e8a49e79237",
@@ -164,52 +223,53 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "16a02ceae35e7a02",
+  "active": "3737e9ea949156c1",
   "lastOpenFiles": [
-    "docs/Guide/Compute/WindowsInstances/CreatingWindowsInstances.md",
-    "docs/Guide/Compute/LinuxInstances/CreatingLinuxInstances.md",
-    "docs/Guide/ToolsandUtilities/ManagingCustomTemplatesandImages.md",
-    "build/search-index.json",
-    "build/sitemap.xml",
-    "build/markdown-page/index.html",
-    "build/markdown-page",
-    "build/assets/js/main.d6e88e0a.js",
-    "build/assets/js/main.d6e88e0a.js.LICENSE.txt",
-    "build/assets/css/styles.d7f40fb2.css",
-    "build/assets/js/fad875d0.9475e378.js",
-    "build/docs/Guide/Networking/FirewallandSecurity/FirewallInstances/ViewingVFDetails/index.html",
-    "build/docs/Guide/Networking/FirewallandSecurity/FirewallInstances/VolumeManagement/index.html",
-    "build/assets/images/WindowsInstance-25b4476a2bae3df0f83bbd9bcb76cb13.png",
-    "build/assets/images/Reconfiguring1-bbdf961ffc6c3e0023eb714d5c0ffb12.png",
-    "build/assets/images/zonetoimage-d7a3f8638b2516d351e037554390e6d8.png",
-    "build/assets/images/WorkingwithInstanceVolumes4-68df67ed3807e7122566313dc9c568fd.png",
-    "build/assets/images/WorkingwithInstanceVolumes2-cdffa180ae536dd8154d923676a73b0a.png",
-    "build/assets/images/WorkingwithInstanceVolumes3-35705b3bdadbceffb87a31bc4ece336a.png",
-    "build/assets/images/WindowsRootDisk-bef2f9939057965ef8bd49e84e3813d0.png",
-    "build/assets/images/WindowsRootDisk-92cded2a8cebdde889e125ba915d8c3d.png",
-    "build/assets/images/WindowsInstance5-7e4ace8c167f9ca73a4e6bf49c2bd639.png",
-    "build/assets/images/WindowsInstanceforalert-4faf87ba89ef3198b3b939d5a30612a9.png",
-    "docs/Guide/Compute/RHELInstances/CreatingRHELInstances.md",
     "docs/Guide/ToolsandUtilities/ManagingInstanceandDiskRestorePoints.md",
-    "docs/Guide/ToolsandUtilities/AboutToolsandUtilities.md",
-    "docs/Guide/Storage/BlockVolumes/AboutBlockVolumes.md",
-    "docs/Guide/CustomerSatisfactionSurvey.md",
-    "docs/Guide/AccessCentral.md",
+    "docs/Guide/ToolsandUtilities/ManagingCustomTemplatesandImages.md",
     "docs/Guide/ToolsandUtilities/ManagingSSHKeysandKeyPairs.md",
+    "docs/Guide/ToolsandUtilities/img/DeleteAction.png",
+    "docs/Guide/ToolsandUtilities/img/SSHKey1.png",
+    "docs/Guide/InstanceProtection/ChangingtheProtectionPlan.md",
+    "docs/Guide/ToolsandUtilities/AboutToolsandUtilities.md",
+    "docs/Guide/InstanceProtection/EnablingInstanceProtection.md",
+    "docs/Guide/InstanceProtection/ViewingProtectedInstances.md",
+    "docs/Guide/InstanceProtection/TurningofftheProtectionPlan.md",
+    "docs/Guide/InstanceProtection/BackupPolicy.md",
     "docs/Guide/Storage/ObjectStorageBucket/SystemRequirements.md",
-    "docs/Guide/Storage/ObjectStorageBucket/FrequentlyAskedQuestions.md",
-    "docs/Guide/Storage/ObjectStorageBucket/FeatureListandIntegrationDetails.md",
+    "docs/Guide/InstanceProtection/AboutInstanceprotection.md",
     "docs/Guide/Storage/ObjectStorageBucket/CreatingObjectStorageBucket.md",
-    "docs/Guide/Storage/ObjectStorageBucket/AboutAnantaObjectStorage.md",
-    "docs/Guide/Storage/BlockVolumes/WorkingwithInstanceVolumes.md",
+    "docs/Guide/Storage/ObjectStorageBucket/FrequentlyAskedQuestions.md",
+    "docs/Guide/Storage/ObjectStorageBucket/IntegrationDetailsandFeatureList.md",
+    "docs/Guide/Storage/ObjectStorageBucket/ViewingObjectStorageBucketDetails.md",
+    "docs/Guide/Storage/ObjectStorageBucket/ViewingObjectStorageBucket.md",
+    "docs/Guide/Storage/ObjectStorageBucket/DeletingObjectBucket.md",
+    "docs/Guide/Storage/BlockVolumes/ManagingOperations.md",
+    "docs/Guide/Storage/BlockVolumes/CreatingRestorePointSchedules.md",
+    "docs/Guide/Storage/BlockVolumes/CreatingDiskRestorePointsandVolumes.md",
+    "docs/Guide/Storage/BlockVolumes/CreatingDataDisk.md",
+    "docs/Guide/Storage/ObjectStorageBucket/img/DeleteBucket1.png",
+    "docs/Guide/Storage/ObjectStorageBucket/img/DeleteBucket.png",
+    "docs/Guide/Storage/ObjectStorageBucket/img/Overview.png",
     "docs/Guide/Storage/BlockVolumes/UsingBlockVolumeswithKubernetes.md",
-    "docs/Guide/Storage/BlockVolumes/_WorkingwithRestorePoints.md",
-    "docs/Guide/Networking/FirewallandSecurity/FirewallInstances/ConfiguringAlerts.md",
-    "docs/Guide/Networking/FirewallandSecurity/FirewallInstances/ViewingGraphsandUtilization.md",
-    "docs/Guide/Networking/FirewallandSecurity/FirewallInstances/ViewingVFDetails.md",
-    "docs/Guide/Networking/FirewallandSecurity/FirewallInstances/AboutFirewallInstances.md",
-    "docs/Guide/Networking/FirewallandSecurity/AddingInstancetoaVFI-basedNetwork/AddingWindowsInstance.md",
-    "docs/Guide/Networking/FirewallandSecurity/AddingInstancetoaVFI-basedNetwork/AddingLinuxInstance.md",
-    "docs/Guide/Networking/IPv4-basedNetworking/UsingRemoteAccessVPNwithVPC.md"
+    "docs/Guide/Storage/BlockVolumes/img/DowloadingVolume1.png",
+    "docs/Guide/Storage/BlockVolumes/img/DownloadingVolume.png",
+    "docs/Guide/Storage/BlockVolumes/img/Attachfrominstance1.png",
+    "docs/Guide/Storage/BlockVolumes/img/AttachfromInstance.png",
+    "docs/Guide/Storage/BlockVolumes/img/DetachFromInstance1.png",
+    "docs/Guide/Compute/RHELInstances/ManagingRHELOperations.md",
+    "docs/Guide/Compute/WindowsInstances/Managing Networks.md",
+    "docs/Guide/Compute/RHELInstances/ManagingNetworks.md",
+    "docs/Guide/Compute/Kubernetes/ManagingNetworkRules.md",
+    "build/docs/Guide/Networking/VirtualFirewall/AddingInstancetoaVFI-basedNetwork/AddingLinuxInstance/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/AddingInstancetoaVFI-basedNetwork/AddingWindowsInstance/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ViewingUtilisation/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ViewingVirtualFirewalls/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ViewingVirtualFirewallInstanceDetails/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ViewingGraphs/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/NetworkingManagement/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ReconfiguringVirtualFirewall/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ManagingInstanceRestorePoint/index.html",
+    "build/docs/Guide/Networking/VirtualFirewall/ManagingVolume/index.html"
   ]
 }

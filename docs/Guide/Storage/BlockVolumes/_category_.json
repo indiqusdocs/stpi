@@ -3,7 +3,7 @@
   "position": 1,
   "link": {
     "type": "generated-index",
-    "description": "Block Volume is like a virtual hard drive. It stores data in fixed-size blocks and is often used for storing files that need fast, consistent access, like databases or operating system files. It’s great when you need storage that works like a traditional disk but with the adaptability and scalability of the cloud."
+    "description": "The Block Volumes section enables you to provision and manage persistent storage volumes for your cloud resources. It allows you to create data disks, generate restore points and volumes for backup and recovery, configure restore point schedules for automated protection, resize block volumes to meet changing storage requirements, and perform various management operations to efficiently maintain storage resources."
   }
 }
 

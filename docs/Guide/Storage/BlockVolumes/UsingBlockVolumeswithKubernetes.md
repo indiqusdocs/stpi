@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 10
 ---
 # Using Block Volumes with Kubernetes
 
@@ -7,6 +7,4 @@ Ananta Kubernetes (AK8s) also uses the underlying Block Volumes service to creat
 
 :::note
 Volume management on cluster nodes is not currently supported on Ananta Cloud Console.
-:::
-
-
+::

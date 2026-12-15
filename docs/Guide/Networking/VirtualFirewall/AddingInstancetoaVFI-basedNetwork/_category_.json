@@ -1,0 +1,9 @@
+{
+  "label": "Adding Instances to a Virtual-Firewall-Based Network",
+  "position": 11,
+  "link": {
+    "type": "generated-index",
+    "description": "You can add an instance to a Virtual Firewall to control and secure its network traffic using the firewall rules. Once you associate an instance with the Virtual Firewall, the firewall can inspect and manage the instance's traffic based on the defined security policies."
+  }
+}
+
