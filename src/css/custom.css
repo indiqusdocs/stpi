@@ -480,3 +480,28 @@ ul.table-of-contents > li > ul > li > ul > li > a.table-of-contents__link::befor
   color: #0B5CAD;
   font-weight: 700;
 }
+
+#video-popup {
+  width: 80%;
+  max-width: 900px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #000;
+}
+
+#video-popup::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+#video-popup .video-close {
+  display: block;
+  margin-left: auto;
+  margin-bottom: 10px;
+  padding: 7px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
